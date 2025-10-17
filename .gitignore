@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+*.env
+
+# VS Code
+.vscode/
+
+# Mac/Linux
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Docker
+*.log
+*.pid
+
+# Archivos temporales
+*.swp
+*.swo
+
+# Bases de datos locales o archivos de pruebas
+*.sqlite3
+inventario.json
+
+# pytest/coverage
+htmlcov/
+.coverage
+.cache
+.pytest_cache/
